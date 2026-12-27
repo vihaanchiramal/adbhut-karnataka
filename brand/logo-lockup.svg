@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Adbhut Karnataka"><style>@import url("https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Noto+Serif+Kannada:wght@700&amp;display=swap");</style><defs><g id="h">
+<path d="M108,92 C122,72 146,56 184,52 C180,62 175,67 168,70 C173,75 170,80 162,82 C166,88 161,92 153,92 C155,98 149,102 141,101 C141,107 134,111 124,110 C118,110 112,107 108,104 Z"></path>
+<path d="M118,99 C134,86 150,76 170,66" fill="none" stroke="#F6F1E7" stroke-width="1.6" stroke-linecap="round"></path>
+<path d="M100,84 C104,70 110,58 120,48 L128,54 C120,62 113,72 108,88 Z"></path>
+<circle cx="127" cy="44" r="9.5"></circle>
+<path d="M134,39 C146,37 155,42 157,51 C151,47 143,47 135,49 Z"></path>
+<path d="M121,37 C119,28 124,21 131,19 C128,26 130,30 134,35 Z"></path>
+<circle cx="129" cy="42" r="2.2" fill="#F6F1E7"></circle>
+<path d="M100,80 C110,86 116,104 114,124 C112,140 106,152 100,160 Z"></path>
+<path d="M106,136 C112,142 116,150 119,158 L112,159 C110,151 106,145 101,141 Z"></path>
+<path d="M100,150 C106,162 114,174 128,186 C116,186 106,180 100,174 Z"></path>
+<path d="M104,148 C116,156 128,164 142,170 C132,175 118,171 106,160 Z"></path>
+</g></defs>
+<g transform="translate(0,10)"><g fill="#A3241C"><use href="#h"/><use href="#h" transform="translate(200,0) scale(-1,1)"/></g><path d="M100,102 L106,112 L100,122 L94,112 Z" fill="#D9A21B"/></g>
+<text x="220" y="82" font-family="Marcellus, serif" font-size="68" fill="#1E1410">Adbhut</text>
+<text x="220" y="148" font-family="Marcellus, serif" font-size="68" fill="#A3241C">Karnataka</text>
+<rect x="222" y="164" width="110" height="2" fill="#D9A21B"/>
+<text x="220" y="200" font-family="'Noto Serif Kannada', serif" font-weight="700" font-size="26" fill="#1E1410">ಅದ್ಭುತ ಕರ್ನಾಟಕ</text></svg>
